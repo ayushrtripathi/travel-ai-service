@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hackathon-app
+
+gemini:
+  api:
+    key: ${GEMINI_API_KEY:AIzaSyBz-lD-6kiHcBj0dIhZ8p6aTMdfs2NvPVY}
+
+logging:
+  level:
+    root: INFO
+    com.example.hackathonapp: DEBUG
+
+
